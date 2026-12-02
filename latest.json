@@ -6,8 +6,8 @@
     4
   ],
   "seats": [
+    "Nguyễn Lê Minh Đức",
     "Dương Hiểu Phong",
-    "",
     "Nguyễn Như Ngọc",
     "Đỗ Hà Phương",
     "",
@@ -18,7 +18,7 @@
     "Hoàng Đàm Khánh Linh",
     "Tạ Khánh Linh",
     "Nguyễn Thanh Tâm",
-    "Hoàng Phương Linh",
+    "",
     "",
     "Đặng Trần Lộc",
     "Nguyễn Diệp Phương",
@@ -42,10 +42,10 @@
     "",
     "Đàm Tiến Thanh",
     "Nguyễn Thanh Phong",
-    "Nguyễn Lê Minh Đức",
+    "Nguyễn Phương Thảo",
+    "Hoàng Phương Linh",
     "Bùi Minh Quân",
     "",
-    "Nguyễn Phương Thảo",
     "",
     "Nguyễn Hữu Khánh Huy",
     "Trần Đức Minh",
@@ -62,5 +62,5 @@
     ""
   ],
   "format": "classroom-layout",
-  "exportedAt": "2026-10-21T16:54:35.030Z"
+  "exportedAt": "2026-12-02T15:18:24.947Z"
 }
